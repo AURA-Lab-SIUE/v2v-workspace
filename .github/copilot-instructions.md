@@ -16,7 +16,7 @@ This workspace belongs to a student in MC 451 or MC 501 Research Methods at Sout
 - Use `summarize()`, spelled with a z.
 - Use the course package's functions where the course uses them: `twitch_chat()` and `twitch_streams()` to load the course data, `clean_dates()` to turn their millisecond timestamps into date-times, `join_chat_streams()` to attach each message's stream snapshot, `sample_messages()` to draw a balanced sample of messages by channel, `reliability()` for intercoder agreement, `run_t_test()` and `run_chi_square()` for those tests, and `theme_v2v()` with `scale_fill_v2v()` or `scale_color_v2v()` for figures.
 - The Inferencing script opens with a settings block that renames the student's variables to `outcome`, `group2`, `group3`, `predictor`, `cat_a`, and `cat_b` and makes the categorical ones factors. Code below the block uses only those names, so the same script runs on the student's own data later.
-- The package is installed with `remotes::install_github("AURA-Lab-SIUE/v2v-r", upgrade = "never")`, never with `install.packages("v2v")`.
+- The package is installed with `remotes::install_github("AURA-Lab-SIUE/v2v-r@v1.0.0", upgrade = "never")`, never with `install.packages("v2v")`.
 - Every analysis reports an effect size, and every figure gets alt text.
 - Do not use base R idioms such as `df$column`, `aggregate()`, `apply()`, or `subset()` when a tidyverse verb does the job.
 - Write code into the `.qmd` chunk the assignment names, and read files by relative path from the workspace folder.
